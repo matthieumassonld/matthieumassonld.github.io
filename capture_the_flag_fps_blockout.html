@@ -1,0 +1,236 @@
+<!DOCTYPE HTML>
+<!-- Strata by HTML5 UP -->
+<html>
+<head>
+    <title>Capture the Flag FPS Blockout - Matthieu Masson</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="stylesheet" href="assets/css/fontawesome-all.min.css" />
+        <style>
+            /* Masonry (column) layout for tight packing */
+            .masonry {
+                column-count: 3;
+                column-gap: 12px;
+            }
+            .masonry .item { display: inline-block; width: 100%; margin: 0 0 12px; break-inside: avoid; overflow: hidden; border-radius:4px; }
+            .masonry .item a.image { display:block; width:100%; height:100%; }
+            .masonry .item img { width:100%; height:100%; object-fit:cover; display:block; }
+
+            /* remove default link underline/border that causes gray bar under image links */
+            .masonry .item a { border-bottom: none !important; background: transparent !important; }
+
+            /* strong overrides to remove spacing/gray bars under thumbnails */
+            .masonry .work-item .image { margin: 0 !important; }
+            .masonry .item, .masonry .item a, .masonry .item img { background: transparent !important; margin: 0 !important; padding: 0 !important; border: 0 !important; }
+            .masonry .item img { display:block; line-height:0; }
+
+            .item-small { height: 120px; }
+            .item-medium { height: 200px; }
+            .item-large { height: 306.6667px; }
+
+            /* responsive columns */
+            @media (max-width: 1100px) { .masonry { column-count: 2; } }
+            @media (max-width: 737px) { .masonry { column-count: 1; column-gap: 8px; } .item-small, .item-medium, .item-large { height: auto; }}
+
+            /* Lane galleries */
+            .lane-gallery { display:flex; justify-content:space-around; margin-bottom:2em; }
+            .lane-gallery img { width:30%; height:auto; margin-right:1%; }
+            .lane-gallery img:last-child { margin-right:0; }
+            @media (max-width: 737px) { .lane-gallery { display:block; } .lane-gallery img { width:100%; margin-right:0; margin-bottom:1em; } .lane-gallery img:last-child { margin-bottom:0; }}
+        </style>
+</head>
+<body class="is-preload">
+    <header id="header">
+        <div class="inner">
+            <a href="index.html" class="image avatar"><img src="images/matt.jpeg" alt="" /></a>
+            <h1><strong>Matthieu Masson</strong><br />Game & Level Designer<br />Mail : <a href="mailto:Contact.mmasson@gmail.com">Contact.mmasson@gmail.com</a></h1>
+        </div>
+    </header>
+    <div id="main">
+        <section id="one">
+            <header class="major">
+                <h2>Banana - 2V2/3V3 Capture the Flag map</h2>
+            </header>
+            <p>
+                <strong>Project details:</strong><br>
+                Developed in 1 day · Made in Unreal Engine 5 · Level Design · Blockout · First iteration
+            </p>
+            <img src="images/ctf/fulls/ScreenShot00013.png" alt="Banana - Capture the Flag Blockout" style="width:100%;margin-bottom:2em;" />
+            <ul class="actions">
+                <li><a href="#gallery" class="button">Go to Gallery</a></li>
+            </ul>
+            <h3>Concept</h3>
+            <p>
+                The concept of this project was to challenge myself with constraints to see how I could create a level without any preparation, using only creativity and knowledge. The constraints imposed were:
+            </p>
+            <ul>
+                <li>No paper design / no reference</li>
+                <li>24 hours constraint</li>
+                <li>Everything made in Unreal Engine 5 without external assets</li>
+                <li>Build a map that is easy to iterate on for future passes</li>
+            </ul>
+            <p>
+                With that in mind, I designed a shooter map inspired by classic competitive FPS (eg. Counter-Strike). The time constraint made a full 5V5 layout impractical, so I focused the design on a 2V2 / 3V3 game mode.
+            </p>
+        </section>
+        <section id="two">
+            <h2>Map Overview</h2>
+            <p>
+                The map is divided into three lanes: Short, Mid and Long. Team A and Team B each spawn on opposite sides of the map for the Capture the Flag gamemode. Each lane creates asymmetrical engagements driven by elevation, choke angles, and cover distribution.
+            </p>
+            <p>
+                Two CTF variants are playable:
+            </p>
+            <ul>
+                <li><strong>Static CTF</strong> — Flag is placed in the middle; teams score by returning the flag to their base.</li>
+                <li><strong>Dynamic CTF</strong> — Flag starts in the middle; picking it up starts scoring until it is dropped; upon death the flag drops where others can pick it up; spawns are dynamic.</li>
+            </ul>
+
+            <img src="images/ctf/fulls/Short-mid-long.png" alt="Banana - Capture the Flag Blockout" style="width:100%;margin-bottom:2em;" />
+
+            <h3>Short</h3>
+            <p>
+                Short favors Team A for holding and pushing, while Team B finds it easier to hold but harder to push. A covered window at the friction point lets Team A control sightlines, and a narrow corridor past that window becomes a good collapse choke. Team B benefits from multiple cover points near their side followed by an exposed approach to the central area.
+            </p>
+
+            <div class="lane-gallery">
+                <a href="images/ctf/fulls/short-1.png" class="image" title="Short Lane 1"><img src="images/ctf/fulls/short-1.png" alt="Short Lane 1" class="thumb-200"></a>
+                <a href="images/ctf/fulls/short-2.png" class="image" title="Short Lane 2"><img src="images/ctf/fulls/short-2.png" alt="Short Lane 2" class="thumb-200"></a>
+                <a href="images/ctf/fulls/short-3.png" class="image" title="Short Lane 3"><img src="images/ctf/fulls/short-3.png" alt="Short Lane 3" class="thumb-200"></a>
+            </div>
+
+            <h3>Mid</h3>
+            <p>
+                Mid is a multi-entry contested space with a no-man's land at its center where daring players are exposed. Team A has three entry points (direct to base, via Short, and a tunnel from Long). Team B has two entries (from Short and Long) and a raised hide to protect the center and mantle into action.
+            </p>
+
+            <div class="lane-gallery">
+                <a href="images/ctf/fulls/mid-1.png" class="image" title="Mid Lane 1"><img src="images/ctf/fulls/mid-1.png" alt="Mid Lane 1" class="thumb-200"></a>
+                <a href="images/ctf/fulls/mid-2.png" class="image" title="Mid Lane 2"><img src="images/ctf/fulls/mid-2.png" alt="Mid Lane 2" class="thumb-200"></a>
+                <a href="images/ctf/fulls/mid-3.png" class="image" title="Mid Lane 3"><img src="images/ctf/fulls/mid-3.png" alt="Mid Lane 3" class="thumb-200"></a>
+            </div>
+
+            <h3>Long</h3>
+            <p>
+                Long is defined by elevation differences. Players use stairs or box-jumps to reach higher ground and an open window exposes movement toward enemy bases. On Team A's side, Long splits into two paths: a right-side elevation route and a left tunnel that routes back to Mid. Team B's Long entrance is closer to their base, letting them reach central Long cover quicker.
+            </p>
+
+            <div class="lane-gallery">
+                <a href="images/ctf/fulls/long-1.png" class="image" title="Long Lane 1"><img src="images/ctf/fulls/long-1.png" alt="Long Lane 1" class="thumb-200"></a>
+                <a href="images/ctf/fulls/long-2.png" class="image" title="Long Lane 2"><img src="images/ctf/fulls/long-2.png" alt="Long Lane 2" class="thumb-200"></a>
+                <a href="images/ctf/fulls/long-3.png" class="image" title="Long Lane 3"><img src="images/ctf/fulls/long-3.png" alt="Long Lane 3" class="thumb-200"></a>
+            </div>
+
+            <h3>Closing thoughts</h3>
+            <p>
+                Each side has trade-offs across lanes, offering varied confrontation scenarios. The constraints forced quick, instinct-driven decisions rather than heavy pre-production. After peer review, I noted some areas would benefit from additional cover to reduce predictability — a simple iteration for future passes.
+            </p>
+        </section>
+        <section id="gallery">
+            <h2>Gallery</h2>
+            <div class="masonry">
+                <article class="work-item item item-large">
+                    <a href="images/ctf/fulls/ScreenShot00000.png" class="image" title="Banana - Blockout screenshot 01"><img src="images/ctf/thumbs/01.jpg" alt="Screenshot 01" /></a>
+                </article>
+                <article class="work-item item item-small">
+                    <a href="images/ctf/fulls/short-1.png" class="image" title="Banana - Blockout screenshot 02"><img src="images/ctf/thumbs/02.jpg" alt="Screenshot 02" /></a>
+                </article>
+                <article class="work-item item item-small">
+                    <a href="images/ctf/fulls/short-2.png" class="image" title="Banana - Blockout screenshot 03"><img src="images/ctf/thumbs/03.jpg" alt="Screenshot 03" /></a>
+                </article>
+                <article class="work-item item item-medium">
+                    <a href="images/ctf/fulls/short-3.png" class="image" title="Banana - Blockout screenshot 04"><img src="images/ctf/thumbs/04.jpg" alt="Screenshot 04" /></a>
+                </article>
+                <article class="work-item item item-small">
+                    <a href="images/ctf/fulls/mid-1.png" class="image" title="Banana - Blockout screenshot 05"><img src="images/ctf/thumbs/05.jpg" alt="Screenshot 05" /></a>
+                </article>
+                <article class="work-item item item-small">
+                    <a href="images/ctf/fulls/mid-2.png" class="image" title="Banana - Blockout screenshot 06"><img src="images/ctf/thumbs/06.jpg" alt="Screenshot 06" /></a>
+                </article>
+                <article class="work-item item item-large">
+                    <a href="images/ctf/fulls/mid-3.png" class="image" title="Banana - Blockout screenshot 07"><img src="images/ctf/thumbs/07.jpg" alt="Screenshot 07" /></a>
+                </article>
+                <article class="work-item item item-small">
+                    <a href="images/ctf/fulls/ScreenShot00007.png" class="image" title="Banana - Blockout screenshot 08"><img src="images/ctf/thumbs/08.jpg" alt="Screenshot 08" /></a>
+                </article>
+                <article class="work-item item item-small">
+                    <a href="images/ctf/fulls/long-1.png" class="image" title="Banana - Blockout screenshot 09"><img src="images/ctf/thumbs/09.jpg" alt="Screenshot 09" /></a>
+                </article>
+                <article class="work-item item item-medium">
+                    <a href="images/ctf/fulls/long-2.png" class="image" title="Banana - Blockout screenshot 10"><img src="images/ctf/thumbs/10.jpg" alt="Screenshot 10" /></a>
+                </article>
+                <article class="work-item item item-small">
+                    <a href="images/ctf/fulls/long-3.png" class="image" title="Banana - Blockout screenshot 11"><img src="images/ctf/thumbs/11.jpg" alt="Screenshot 11" /></a>
+                </article>
+                <article class="work-item item item-small">
+                    <a href="images/ctf/fulls/ScreenShot00011.png" class="image" title="Banana - Blockout screenshot 12"><img src="images/ctf/thumbs/12.jpg" alt="Screenshot 12" /></a>
+                </article>
+                <article class="work-item item item-large">
+                    <a href="images/ctf/fulls/ScreenShot00012.png" class="image" title="Banana - Blockout screenshot 13"><img src="images/ctf/thumbs/13.jpg" alt="Screenshot 13" /></a>
+                </article>
+                <article class="work-item item item-medium">
+                    <a href="images/ctf/fulls/ScreenShot00013.png" class="image" title="Banana - Blockout screenshot 14"><img src="images/ctf/thumbs/14.jpg" alt="Screenshot 14" /></a>
+                </article>
+            </div>
+        </section>
+    </div>
+    <footer id="footer">
+        <div class="inner">
+            <ul class="icons">
+                <li><a href="https://www.linkedin.com/in/matthieu-masson-665905138/" target="_blank" rel="noopener noreferrer" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
+                <li><a href="mailto:Contact.mmasson@gmail.com" target="_blank" rel="noopener noreferrer" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
+            </ul>
+            <div style="margin-top: 1em; text-align: right;">
+              <a href="index.html" class="button">Back to Portfolio</a>
+            </div>
+            <ul class="copyright">
+                <li>&copy; Untitled</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+            </ul>
+        </div>
+    </footer>
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/jquery.poptrox.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Initialize poptrox for the gallery section (uses same options as main.js)
+        $(window).on('load', function() {
+            // Main masonry gallery (bottom) - stays global
+            $('#gallery').poptrox({
+                caption: function($a) { return $a.attr('title') || ''; },
+                overlayColor: '#2c2c2c',
+                overlayOpacity: 0.85,
+                popupCloserText: '',
+                popupLoaderText: '',
+                selector: '.work-item a.image',
+                usePopupCaption: true,
+                usePopupDefaultStyling: false,
+                usePopupEasyClose: false,
+                usePopupNav: true,
+                windowMargin: (breakpoints.active('<=small') ? 0 : 50)
+            });
+
+            // Initialize poptrox on each lane-gallery so each gallery is exclusive
+            $('.lane-gallery').each(function() {
+                var $container = $(this);
+                $container.poptrox({
+                    caption: function($a) { return $a.attr('title') || ''; },
+                    overlayColor: '#2c2c2c',
+                    overlayOpacity: 0.85,
+                    popupCloserText: '',
+                    popupLoaderText: '',
+                    selector: 'a.image',
+                    usePopupCaption: true,
+                    usePopupDefaultStyling: false,
+                    usePopupEasyClose: false,
+                    usePopupNav: true,
+                    windowMargin: (breakpoints.active('<=small') ? 0 : 50)
+                });
+            });
+        });
+    </script>
+</body>
+</html>

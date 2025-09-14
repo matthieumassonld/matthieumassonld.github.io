@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<!-- Strata by HTML5 UP -->
+<html>
+  <head>
+    <title>Platformer Blockout - Matthieu Masson</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, user-scalable=no"
+    />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="stylesheet" href="assets/css/fontawesome-all.min.css" />
+    <style>
+      /* Lane galleries (copied from capture_the_flag_fps_blockout.html) */
+      .lane-gallery { display:flex; justify-content:space-around; margin-bottom:2em; }
+      /* default images in lane gallery are responsive; thumb-200 overrides this when present */
+      .lane-gallery img { width:30%; height:auto; margin-right:1%; }
+      .lane-gallery img:last-child { margin-right:0; }
+      /* ensure thumb-200 inside lane-gallery is a fixed 200x200 centered crop */
+      .lane-gallery img.thumb-200 { width:200px; height:200px; object-fit:cover; object-position:center center; margin-right:1%; }
+      .lane-gallery img.thumb-200:last-child { margin-right:0; }
+      @media (max-width: 737px) { 
+        .lane-gallery { display:block; } 
+        .lane-gallery img { width:100%; margin-right:0; margin-bottom:1em; }
+        .lane-gallery img:last-child { margin-bottom:0; }
+        /* on small screens make thumb-200 responsive to full width */
+        .lane-gallery img.thumb-200 { width:100%; height:auto; object-fit:cover; margin-bottom:1em; }
+        .lane-gallery img.thumb-200:last-child { margin-bottom:0; }
+      }
+    </style>
+  </head>
+  <body class="is-preload">
+    <header id="header">
+      <div class="inner">
+        <a href="index.html" class="image avatar"
+          ><img src="images/matt.jpeg" alt=""
+        /></a>
+        <h1>
+          <strong>Matthieu Masson</strong><br />Game & Level Designer<br />Mail
+          :
+          <a href="mailto:Contact.mmasson@gmail.com"
+            >Contact.mmasson@gmail.com</a
+          >
+        </h1>
+      </div>
+    </header>
+    <div id="main">
+      <section id="one">
+        <header class="major">
+          <h2>Harbor - Little Nightmare inspired Level</h2>
+        </header>
+        <strong>Project Details:</strong><br />
+        Made in Unreal Engine 5<br />
+        Implementation 100% in Blueprint<br />
+        Game Design<br />
+        Level Design <br />
+        Blockout<br />
+        Development Time :
+        <ul style="margin-top: 0.25em; margin-left: 1.5em">
+          <li>
+            Game mechanics prototype (3Cs, Game Ingredients etc) : 2 Weeks
+          </li>
+          <li>Level design blockout : 2 Weeks</li>
+        </ul>
+
+        <ul class="actions"></ul>
+        <!-- YouTube video placeholder: replace VIDEO_ID with the actual YouTube ID -->
+        <div class="video-container" style="max-width:900px; margin:1.5em auto;">
+          <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden;">
+            <iframe src="https://www.youtube.com/embed/m5-7yQs5PEg" title="Platformer Blockout Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute; top:0; left:0; width:100%; height:100%;"></iframe>
+          </div>
+          <p style="text-align:center; font-size:0.9em; color:#666; margin-top:0.5em;">Video: <em>Playthrough Harbor</em></p>
+        </div>
+      </section>
+      <section id="two">
+        <h2>Concept</h2>
+        <p>
+          The concept of this project was to explore creating gameplay spaces
+          different from the usual 3D ones I built. Instead of going with the
+          typical one-lane sidescroller, I chose to approach it similarly to how
+          the Little Nightmares series of games does. I also used this
+          opportunity to learn new techniques in game design, related to
+          animation implementation, Game ingredients prototyping etc
+        </p>
+      </section>
+      <section id="three">
+        <h2>Setting up the work</h2>
+        <p>
+          In the pre-production phase of this level, I focused on laying a
+          strong foundation for both gameplay flow and narrative integration. I
+          began by researching references and gathering visual inspiration to
+          establish the overall mood and setting. From there, I created a list
+          of features I wanted to implement, as well as a concept sketch of the
+          level flow. I try not to go too much in detail on the level itself, to
+          leave space for spontaneous creativity. This stage was crucial for
+          identifying potential challenges early, aligning the level design with
+          the game’s core mechanics, and setting a clear creative direction
+          before moving into production.
+        </p>
+        <div class="blockout-gif" style="text-align:center; margin:1.5em 0;">
+          <img src="images/blockout/fulls/Design_sans_titre_1.gif" alt="Blockout GIF" style="max-width:100%; height:auto;" loading="lazy" />
+        </div>
+      </section>
+      <section id="four">
+        <h2>Gameplay prototyping</h2>
+        <p>
+          During the prototyping phase, I focused on developing and testing the
+          core gameplay systems that would define the player’s interaction with
+          the environment. I built functional prototypes for a mantle system,
+          stair climbing, and a responsive camera setup to ensure smooth and
+          intuitive movement. I also implemented a push/pull mechanic limited to
+          specific actors, giving players puzzle-solving opportunities without
+          breaking immersion. In addition, I designed and tested moving
+          platforms to support traversal challenges and add variety to level
+          pacing.
+        </p>
+      </section>
+      <section id="five">
+        <h2>Gameplay sections</h2>
+        <h3>Dock</h3>
+        <p>
+          The first playable section takes place on an abandoned dock, designed
+          to immediately set the tone of isolation and tension. Here, players
+          are introduced to the core movement systems, such as mantling and
+          stair climbing, in a controlled but atmospheric environment. The
+          dock’s layout emphasizes verticality and navigation, requiring players
+          to climb containers, push or pull designated objects to create
+          pathways, and carefully move across shifting platforms. Strategic
+          lighting highlights key areas while leaving others in shadow,
+          encouraging exploration and environmental awareness. This section
+          functions as both a tutorial and a mood-setter, easing players into
+          the mechanics while immersing them in the eerie, industrial setting of
+          the level. After leaving the dock, the gameplay shifts onto a series
+          of stacked shipping containers, creating a more vertical and dynamic
+          challenge for the player. This area builds on the core traversal
+          mechanics introduced earlier, requiring precise use of mantling, stair
+          climbing etc. This section escalates the difficulty slightly,
+          rewarding players who have mastered the earlier dock area and
+          preparing them for the more complex platforming ahead.
+        </p>
+        <div class="lane-gallery">
+          <a href="images/blockout/fulls/dock-1.png" class="image" title="Dock - View 1"><img src="images/blockout/fulls/dock-1.png" alt="Dock 1" class="thumb-200"></a>
+          <a href="images/blockout/fulls/dock-2.png" class="image" title="Dock - View 2"><img src="images/blockout/fulls/dock-2.png" alt="Dock 2" class="thumb-200"></a>
+          <a href="images/blockout/fulls/dock-3.png" class="image" title="Dock - View 3"><img src="images/blockout/fulls/dock-3.png" alt="Dock 3" class="thumb-200"></a>
+          <a href="images/blockout/fulls/dock-4.png" class="image" title="Dock - View 4"><img src="images/blockout/fulls/dock-4.png" alt="Dock 4" class="thumb-200"></a>
+        </div>
+        <h3>Warehouse</h3>
+        <p>
+          The second major section of the level takes place inside a warehouse,
+          offering a shift in atmosphere and gameplay pacing. The player begins
+          at a high gateway overlooking the space, establishing a sense of scale
+          before descending into a cold-room filled with hanging fish. This area
+          narrows the player’s field of vision and creates a tense,
+          claustrophobic moment where careful navigation is required. From
+          there, the path opens up into a large industrial chamber dominated by
+          conveyor belts and treadmills, introducing moving platforms as a core
+          traversal challenge. The player must time their movements precisely to
+          avoid being carried off course while using mantling and climbing to
+          stay in control. This section balances environmental storytelling with
+          mechanical escalation, transitioning the player from eerie confinement
+          into a high-energy platforming sequence that reinforces the industrial
+          theme of the level. The warehouse section introduces the main
+          objective of this part of the level: unlocking the heavy cold-room
+          door spotted early on. To progress, the player must first navigate
+          into an adjacent chamber filled with moving treadmills that force them
+          to repeat familiar traversal techniques under the added pressure of
+          constant forward momentum. This mechanical floor creates a sense of
+          urgency, as mistakes risk dragging the player into hazards or forcing
+          restarts. At the same time, stealth becomes a key layer of the
+          challenge. A Fisherman AI patrols the platforms, scanning for
+          intruders and reacting aggressively to any noise or movement. Players
+          must balance quick, precise traversal with careful positioning to
+          avoid detection. Success rewards them with a crucial key, after which
+          a narrow underground pipe serves as the escape route, looping them
+          back beneath the cold room and emerging right at the locked door they
+          first encountered, creating a satisfying sense of payoff and
+          continuity.
+        </p>
+        <div class="lane-gallery">
+          <a href="images/blockout/fulls/warehouse-1.png" class="image" title="Warehouse - View 1"><img src="images/blockout/fulls/warehouse-1.png" alt="Warehouse 1" class="thumb-200"></a>
+          <a href="images/blockout/fulls/warehouse-2.png" class="image" title="Warehouse - View 2"><img src="images/blockout/fulls/warehouse-2.png" alt="Warehouse 2" class="thumb-200"></a>
+          <a href="images/blockout/fulls/warehouse-3.png" class="image" title="Warehouse - View 3"><img src="images/blockout/fulls/warehouse-3.png" alt="Warehouse 3" class="thumb-200"></a>
+          <a href="images/blockout/fulls/warehouse-4.png" class="image" title="Warehouse - View 4"><img src="images/blockout/fulls/warehouse-4.png" alt="Warehouse 4" class="thumb-200"></a>
+        </div>
+      </section>
+    </div>
+    <footer id="footer">
+      <div class="inner">
+        <ul class="icons">
+          <li>
+            <a
+              href="https://www.linkedin.com/in/matthieu-masson-665905138/"
+              target="_blank" rel="noopener noreferrer"
+              class="icon brands fa-linkedin"
+              ><span class="label">LinkedIn</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="mailto:Contact.mmasson@gmail.com"
+              target="_blank" rel="noopener noreferrer"
+              class="icon solid fa-envelope"
+              ><span class="label">Email</span></a
+            >
+          </li>
+        </ul>
+        <div style="margin-top: 1em; text-align: right">
+          <a href="index.html" class="button">Back to Portfolio</a>
+        </div>
+        <ul class="copyright">
+          <li>&copy; Untitled</li>
+          <li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+        </ul>
+      </div>
+    </footer>
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/jquery.poptrox.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+      // Initialize poptrox for lane-gallery blocks (same options as other page)
+      $(window).on('load', function() {
+        $('.lane-gallery').each(function() {
+          var $container = $(this);
+          $container.poptrox({
+            caption: function($a) { return $a.attr('title') || ''; },
+            overlayColor: '#2c2c2c',
+            overlayOpacity: 0.85,
+            popupCloserText: '',
+            popupLoaderText: '',
+            selector: 'a.image',
+            usePopupCaption: true,
+            usePopupDefaultStyling: false,
+            usePopupEasyClose: false,
+            usePopupNav: true,
+            windowMargin: (breakpoints.active('<=small') ? 0 : 50)
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
