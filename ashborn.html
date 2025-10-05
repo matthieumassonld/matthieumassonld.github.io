@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<!-- Strata by HTML5 UP -->
+<html>
+  <head>
+    <title>Platformer Blockout - Matthieu Masson</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, user-scalable=no"
+    />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="stylesheet" href="assets/css/fontawesome-all.min.css" />
+    <style>
+      /* Lane galleries (copied from capture_the_flag_fps_blockout.html) */
+      .lane-gallery {
+        display: flex;
+        justify-content: space-around;
+        margin-bottom: 2em;
+      }
+      /* default images in lane gallery are responsive; thumb-200 overrides this when present */
+      .lane-gallery img {
+        width: 30%;
+        height: auto;
+        margin-right: 1%;
+      }
+      .lane-gallery img:last-child {
+        margin-right: 0;
+      }
+      /* ensure thumb-200 inside lane-gallery is a fixed 200x200 centered crop */
+      .lane-gallery img.thumb-200 {
+        width: 200px;
+        height: 200px;
+        object-fit: cover;
+        object-position: center center;
+        margin-right: 1%;
+      }
+      .lane-gallery img.thumb-200:last-child {
+        margin-right: 0;
+      }
+      @media (max-width: 737px) {
+        .lane-gallery {
+          display: block;
+        }
+        .lane-gallery img {
+          width: 100%;
+          margin-right: 0;
+          margin-bottom: 1em;
+        }
+        .lane-gallery img:last-child {
+          margin-bottom: 0;
+        }
+        /* on small screens make thumb-200 responsive to full width */
+        .lane-gallery img.thumb-200 {
+          width: 100%;
+          height: auto;
+          object-fit: cover;
+          margin-bottom: 1em;
+        }
+        .lane-gallery img.thumb-200:last-child {
+          margin-bottom: 0;
+        }
+      }
+    </style>
+  </head>
+  <body class="is-preload">
+    <header id="header">
+      <div class="inner">
+        <a href="index.html" class="image avatar"
+          ><img src="images/matt.jpeg" alt=""
+        /></a>
+        <h1>
+          <strong>Matthieu Masson</strong><br />Game & Level Designer<br />Mail
+          :
+          <a href="mailto:Contact.mmasson@gmail.com"
+            >Contact.mmasson@gmail.com</a
+          >
+        </h1>
+      </div>
+    </header>
+    <div id="main">
+      <section id="one">
+        <header class="major">
+          <h2>Ashborn - Side-scroller game based on the Mistborn series</h2>
+        </header>
+        <strong>Project Details:</strong><br />
+        Made in collaboration with Lukacs Racz<br />
+        Made in Unreal Engine 5<br />
+        Implementation partially in Blueprint and C++<br />
+        Level Design <br />
+        Creative direction<br />
+        Blockout<br />
+
+        <ul class="actions"></ul>
+        <!-- YouTube video placeholder: replace VIDEO_ID with the actual YouTube ID -->
+        <div
+          class="video-container"
+          style="max-width: 900px; margin: 1.5em auto"
+        >
+          <div
+            style="
+              position: relative;
+              padding-bottom: 56.25%;
+              height: 0;
+              overflow: hidden;
+            "
+          >
+            <iframe
+              src="https://www.youtube.com/embed/IWKAz8yOevc"
+              title="Side-scroller game based on the Mistborn series"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              style="
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+              "
+            ></iframe>
+          </div>
+          <p
+            style="
+              text-align: center;
+              font-size: 0.9em;
+              color: #666;
+              margin-top: 0.5em;
+            "
+          >
+            Video: <em>Playthrough Ashborn</em>
+          </p>
+        </div>
+      </section>
+      <section id="two">
+        <h2>Concept</h2>
+        <p>
+          This level concept is inspired by the rich, atmospheric world of
+          Brandon Sanderson's Mistborn series, reimagined as a 2D side-scroller.
+          The design draws on the saga's distinctive blend of ash-strewn
+          landscapes, looming keeps, and oppressive cityscapes, using these
+          environments to frame traversal and combat challenges that highlight
+          the powers of Allomancy. The focus is on translating the series' sense
+          of momentum, tension, and verticality into mechanics that feel both
+          intuitive and true to the source material.
+        </p>
+      </section>
+      <section id="three">
+        <h2>Pre-production and referencing</h2>
+        <p>
+          My partner, Lukacs Racz, and I began by defining the high-level vision
+          for the game, focusing on how a side-scroller could best convey the
+          unique atmosphere and mechanics of the Mistborn universe. We
+          brainstormed core pillars such as traversal, combat rhythm, and
+          environmental storytelling, ensuring our design choices stayed
+          grounded in the source material. From there, we gathered references
+          and inspirations—from both existing platformers and cinematic
+          depictions of dark, industrial fantasy worlds—to guide the visual tone
+          and mechanical feel of the project. This early stage allowed us to
+          establish a clear foundation before moving into more detailed
+          planning.
+        </p>
+        <div class="lane-gallery">
+          <a
+            href="images/ashborn/pre-prod1.JPG"
+            class="image"
+            title = "Miro-board"
+            ><img
+              src="images/ashborn/pre-prod1.JPG"
+              alt="Dock 1"
+              class="thumb-200"
+          /></a>
+          <a
+            href="images/ashborn/pre-prod2.png"
+            class="image"
+            title = "Concept Art"
+            ><img
+              src="images/ashborn/pre-prod2.png"
+              alt="Dock 2"
+              class="thumb-200"
+          /></a>
+        </div>
+      </section>
+      <section id="four">
+        <h2>Gameplay components</h2>
+        <p>
+          The gameplay in this level is built around two main components that
+          showcase and support these mechanics: fast-paced platforming and
+          traversal puzzles. The platforming emphasizes momentum and precision,
+          encouraging players to chain pushes and pulls together in quick
+          succession to maintain flow and reach new areas. The puzzles, on the
+          other hand, slow the pace and challenge the player to think creatively
+          about object interactions, environmental manipulation, and timing.
+          While these elements form the foundation of the current design, the
+          next step is to introduce combat phases that leverage the same
+          push-and-pull mechanics, with the coin toss serving as a distinctive
+          tool for both offense and mobility. A basic example of the coin toss
+          mechanic is already introduced at the end of the level, foreshadowing
+          its larger role in future encounters.
+        </p>
+        <div class="lane-gallery">
+          <a
+            href="images/ashborn/gameplay/ScreenShot00019.png"
+            class="image"
+            title="Fast paced platforming 1"
+            ><img
+              src="images/ashborn/gameplay/ScreenShot00019.png"
+              alt="Fast paced platforming 1"
+              class="thumb-200"
+          /></a>
+          <a
+            href="images/ashborn/gameplay/ScreenShot00022.png"
+            class="image"
+            title="Traversal puzzle 1"
+            ><img
+              src="images/ashborn/gameplay/ScreenShot00022.png"
+              alt="Traversal puzzle 1"
+              class="thumb-200"
+          /></a>
+          <a
+            href="images/ashborn/gameplay/ScreenShot00023.png"
+            class="image"
+            title="Fast paced platforming 2"
+            ><img
+              src="images/ashborn/gameplay/ScreenShot00023.png"
+              alt="Fast paced platforming 2"
+              class="thumb-200"
+          /></a>
+          <a
+            href="images/ashborn/gameplay/ScreenShot00027.png"
+            class="image"
+            title="Traversal puzzle 2"
+            ><img
+              src="images/ashborn/gameplay/ScreenShot00027.png"
+              alt="Traversal puzzle 2"
+              class="thumb-200"
+          /></a>
+        </div>
+      </section>
+      <section id="five">
+        <h2>Main mechanics</h2>
+        <p>
+          At the core of the level are two interconnected mechanics derived from
+          Allomancy: pushing and pulling on metallic objects. When interacting
+          with movable objects, the player can push them away or pull them
+          closer, creating dynamic opportunities for puzzle-solving, combat, and
+          environmental manipulation. In contrast, when targeting static objects
+          anchored in the environment, the same forces are applied to the player
+          instead, propelling them through space or dragging them toward the
+          object. Certain metallic elements introduce special behaviors to
+          expand the puzzle design, such as a tiltable chimney that shifts
+          platforms or a lever that alters the environment when manipulated.
+          This duality not only captures the momentum-driven feel of Mistborn's
+          magic system but also establishes a versatile toolkit that supports
+          both traversal and moment-to-moment gameplay challenges.
+        </p>
+        <div class="lane-gallery">
+          <a
+            href="images/ashborn/main-mecha/ScreenShot00017.png"
+            class="image"
+            title="Static object - Pushing"
+            ><img
+              src="images/ashborn/main-mecha/ScreenShot00017.png"
+              alt="Static object - Pushing"
+              class="thumb-200"
+          /></a>
+          <a
+            href="images/ashborn/main-mecha/ScreenShot00021.png"
+            class="image"
+            title="Static object - Pulling"
+            ><img
+              src="images/ashborn/main-mecha/ScreenShot00021.png"
+              alt="Static object - Pulling"
+              class="thumb-200"
+          /></a>
+          <a
+            href="images/ashborn/main-mecha/ScreenShot00026.png"
+            class="image"
+            title="Movable Object"
+            ><img
+              src="images/ashborn/main-mecha/ScreenShot00026.png"
+              alt="Movable Object"
+              class="thumb-200"
+          /></a>
+        </div>     
+      </section>
+      <section id="five">
+        <h2>Level sections</h2>
+        <p>
+          The level is set in Luthadel and is designed as one of the game's
+          opening experiences, gradually introducing players to both the world
+          and core mechanics. It begins in the Lower District, a cramped,
+          impoverished area where the Skaas live, featuring narrow alleys and
+          closely packed buildings that emphasize tight platforming and careful
+          navigation. From there, the player moves into the Factory District, a
+          more industrial zone that acts as a transition space, combining
+          elements of both fast-paced platforming and slower traversal puzzles
+          to prepare the player for the challenges ahead. Finally, the level
+          culminates in the Upper City, home to the nobility, where verticality,
+          roof-to-roof traversal, and more complex environmental puzzles
+          highlight the contrast between the districts and encourage the player
+          to fully engage with the push-and-pull mechanics throughout the
+          journey.
+        </p>
+        <div class="lane-gallery">
+          <a
+            href="images/ashborn/level/ScreenShot00020.png"
+            class="image"
+            title="Lower District"
+            ><img
+              src="images/ashborn/level/ScreenShot00020.png"
+              alt="Lower District"
+              class="thumb-200"
+          /></a>
+          <a
+            href="images/ashborn/level/ScreenShot00025.png"
+            class="image"
+            title="Factory District - Transition"
+            ><img
+              src="images/ashborn/level/ScreenShot00025.png"
+              alt="Factory District - Transition"
+              class="thumb-200"
+          /></a>
+          <a
+            href="images/ashborn/level/ScreenShot00028.png"
+            class="image"
+            title="Upper City - Roof 1"
+            ><img
+              src="images/ashborn/level/ScreenShot00028.png"
+              alt="Upper City - Roof 1"
+              class="thumb-200"
+          /></a>
+          <a
+            href="images/ashborn/level/ScreenShot00029.png"
+            class="image"
+            title="Upper City - Roof 2"
+            ><img
+              src="images/ashborn/level/ScreenShot00029.png"
+              alt="Upper City - Roof 2"
+              class="thumb-200"
+          /></a>
+        </div>
+      </section>
+    </div>
+    <footer id="footer">
+      <div class="inner">
+        <ul class="icons">
+          <li>
+            <a
+              href="https://www.linkedin.com/in/matthieu-masson-665905138/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="icon brands fa-linkedin"
+              ><span class="label">LinkedIn</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="mailto:Contact.mmasson@gmail.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="icon solid fa-envelope"
+              ><span class="label">Email</span></a
+            >
+          </li>
+        </ul>
+        <div style="margin-top: 1em; text-align: right">
+          <a href="index.html" class="button">Back to Portfolio</a>
+        </div>
+        <ul class="copyright">
+          <li>&copy; 2025 Matthieu Masson. All rights reserved.</li>
+          <li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+        </ul>
+      </div>
+    </footer>
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/jquery.poptrox.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+      // Initialize poptrox for lane-gallery blocks (same options as other page)
+      $(window).on("load", function () {
+        $(".lane-gallery").each(function () {
+          var $container = $(this);
+          $container.poptrox({
+            caption: function ($a) {
+              return $a.attr("title") || "";
+            },
+            overlayColor: "#2c2c2c",
+            overlayOpacity: 0.85,
+            popupCloserText: "",
+            popupLoaderText: "",
+            selector: "a.image",
+            usePopupCaption: true,
+            usePopupDefaultStyling: false,
+            usePopupEasyClose: false,
+            usePopupNav: true,
+            windowMargin: breakpoints.active("<=small") ? 0 : 50,
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
